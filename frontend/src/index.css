@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+:root{
+--primary-1: #667eea;
+--primary-2: #764ba2;
+}
+
+
+body { font-family: 'Poppins', sans-serif; background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%); }
+
+
+.card { @apply bg-white rounded-xl p-6 shadow-md; border-left: 4px solid var(--primary-1); }
+.hero { @apply rounded-lg p-6 text-white; background: linear-gradient(135deg,var(--primary-1) 0%,var(--primary-2) 100%); }
+
+
+.correct-word { background:#d4edda; padding:4px 8px; border-radius:6px; }
+.incorrect-word { background:#f8d7da; padding:4px 8px; border-radius:6px; text-decoration:line-through; }
+.user-word { background:#fff3cd; padding:4px 8px; border-radius:6px; }
+.missing-word { background:#f8d7da; padding:4px 8px; border-radius:6px; text-decoration:line-through; }
+.extra-word { background:#e2e3e5; padding:4px 8px; border-radius:6px; }
+
+
+.container { max-width:1200px; margin:2rem auto; padding:1rem; }

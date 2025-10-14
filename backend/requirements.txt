@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart
+whisper
+jiwer
+gTTS
+werkzeug
+PyJWT
+python-dotenv
